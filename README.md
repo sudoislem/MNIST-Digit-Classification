@@ -1,4 +1,4 @@
-# MNIST Digit Recognizer
+# MNIST Digit Classification
 
 An interactive desktop application built with **PyTorch** and **Tkinter** that recognizes handwritten digits (`0–9`) in real time using a Convolutional Neural Network (CNN).
 
